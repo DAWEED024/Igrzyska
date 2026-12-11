@@ -113,3 +113,21 @@ html, body {
 }
 
 .artwork:not([src]), .toggle[hidden] { visibility: hidden; }
+
+.sr-only[data-message] {
+  inset-inline: max(16px, env(safe-area-inset-left), env(safe-area-inset-right));
+  inset-block-end: max(90px, calc(env(safe-area-inset-bottom) + 72px));
+  inline-size: fit-content;
+  max-inline-size: 30rem;
+  block-size: auto;
+  margin: 0 auto;
+  padding: 8px 12px;
+  overflow: visible;
+  clip-path: none;
+  white-space: normal;
+  border-radius: 6px;
+  color: #fff;
+  background: #100e0bea;
+  font: 0.875rem/1.4 system-ui, sans-serif;
+  text-align: center;
+}
